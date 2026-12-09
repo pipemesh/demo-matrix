@@ -102,7 +102,7 @@ pipeline:
         VERIFIED: "test[stream=${{ matrix.stream }}]/verified"
       script: |
         echo "publishing stream ${{ matrix.stream }}"
-        cat out-${{ matrix.stream }}/verified.txt
+        cat "$VERIFIED"
         echo "published ${{ matrix.stream }}"
 
 pipemesh:
